@@ -28,6 +28,7 @@ const RAW_RUNTIME_STATE =
       [null, {\
         "packageLocation": "./",\
         "packageDependencies": [\
+          ["@telegraf/types", "npm:9.0.0"],\
           ["@types/node", "npm:24.3.0"],\
           ["dotenv", "npm:16.6.1"],\
           ["telegraf", "npm:4.16.3"],\
@@ -82,6 +83,13 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../../../../.yarn/berry/cache/@telegraf-types-npm-7.1.0-82bdbb2849-10c0.zip/node_modules/@telegraf/types/",\
         "packageDependencies": [\
           ["@telegraf/types", "npm:7.1.0"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:9.0.0", {\
+        "packageLocation": "../../../../.yarn/berry/cache/@telegraf-types-npm-9.0.0-4cb5fd9428-10c0.zip/node_modules/@telegraf/types/",\
+        "packageDependencies": [\
+          ["@telegraf/types", "npm:9.0.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -357,6 +365,7 @@ const RAW_RUNTIME_STATE =
       ["workspace:.", {\
         "packageLocation": "./",\
         "packageDependencies": [\
+          ["@telegraf/types", "npm:9.0.0"],\
           ["@types/node", "npm:24.3.0"],\
           ["dotenv", "npm:16.6.1"],\
           ["telegraf", "npm:4.16.3"],\
